@@ -1,0 +1,5 @@
+{
+  "name": "Same party in 30 years",
+  "description": "Upload a photo from a party, and see what the person might look like at the same party in 30 years! This app uses AI to generate an aged version of the photo.",
+  "requestFramePermissions": []
+}
